@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inception - A Origem</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header-main">
+    <h1>Inception - A Origem</h1>
+    <nav class="menu">
+      <a href="#sinopse">Sinopse</a>
+      <a href="#elenco">Elenco</a>
+      <a href="#trailer">Trailer</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sinopse" class="content-section">
+      <h2>Sinopse</h2>
+      <p>Dom Cobb é um ladrão especializado em extrair segredos dos recessos mais profundos da mente das pessoas durante o sono, usando a tecnologia de compartilhamento de sonhos. Cobb é procurado por vários inimigos, mas lhe é oferecida uma chance de redenção: realizar a tarefa de "inception", ou seja, plantar uma ideia na mente de alguém, em vez de roubá-la.</p>
+    </section>
+
+    <section id="elenco" class="content-section">
+      <h2>Elenco</h2>
+      <ul>
+        <li>Leonardo DiCaprio como Dom Cobb</li>
+        <li>Joseph Gordon-Levitt como Arthur</li>
+        <li>Ellen Page como Ariadne</li>
+        <li>Tom Hardy como Eames</li>
+        <li>Cillian Murphy como Robert Fischer</li>
+      </ul>
+    </section>
+
+    <section id="trailer" class="content-section">
+      <h2>Trailer</h2>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/YoHD9XEInc0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </section>
+  </main>
+
+  <footer class="footer-main">
+    <p>2025. Todos os direitos reservados. | <a href="#">Instagram</a> | <a href="#">Facebook</a></p>
+  </footer>
+</body>
+</html>
